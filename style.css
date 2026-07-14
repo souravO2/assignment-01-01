@@ -1,0 +1,350 @@
+* {
+  font-family: "Host Grotesk", sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.commonbtn {
+  width: fit-content;
+  height: max-content;
+  padding: 15px 20px;
+  background-color: #e8ba2e;
+  border: 0;
+  border-radius: 10px;
+  font-weight: 600;
+  box-shadow: 0 0 3px black;
+}
+
+.commonbtn:hover {
+  cursor: pointer;
+}
+
+/* navbar starts */
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-sizing: border-box;
+  padding: 10px 40px;
+  width: 100%;
+}
+
+nav .navmid ul {
+  color: #575757;
+  display: flex;
+  list-style: none;
+  gap: 30px;
+}
+
+nav .navmid a {
+  color: black;
+  text-decoration: none;
+}
+
+/* navbar ends */
+/* hero section starts */
+main {
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url(./img/e01ddd34d3a32984529a5a62c75378c3177fa50f.png);
+  height: 90vh;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: end;
+  color: white;
+  border: 0;
+  border-radius: 16px;
+  margin: 1% 2%;
+}
+
+main div {
+  width: 500px;
+  padding-left: 3%;
+  padding-bottom: 5%;
+}
+
+main div p {
+  padding: 20px 0;
+}
+
+main div h1 {
+  font-size: 88px;
+  font-weight: 700;
+}
+
+/* hero section ends */
+/* review section starts */
+.review {
+  display: flex;
+  justify-content: space-between;
+  text-align: center;
+  padding: 1% 10%;
+  background-color: #e8ba2e;
+  margin: 1% 0;
+}
+
+.review h1 {
+  font-size: 72px;
+  font-weight: 700;
+  margin: 10px 0;
+}
+
+/* review ends */
+/* host section starts */
+.host {
+  display: grid;
+  gap: 50px;
+  justify-content: center;
+}
+
+.host h1 {
+  font-size: 56px;
+  margin-top: 70px;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.host .innerdiv {
+  display: flex;
+  gap: 5%;
+  padding: 0 2%;
+  align-items: center;
+}
+
+.innerdiv img {
+  border: 0;
+  border-radius: 16px;
+  box-shadow: 0 0 3px black;
+}
+
+.host .innerdiv h2 {
+  font-size: 40px;
+  font-weight: 700;
+}
+
+.host .innerdiv ul {
+  list-style-position: inside;
+}
+
+.host .rightdiv {
+  display: grid;
+  gap: 20px;
+  max-width: 700px;
+}
+
+.rightdiv p,
+ul {
+  color: #4d4d4d;
+  line-height: 1.5;
+}
+
+.host .hostbtn {
+  justify-self: center;
+}
+
+/* host ends */
+/* table starts  */
+.table {
+  display: flex;
+  flex-direction: column;
+  border-radius: 16px;
+  box-shadow: 0 0 3px black;
+  padding: 2%;
+  margin: 5%;
+}
+
+.table table caption {
+  padding: 1%;
+  text-align: left;
+}
+
+.table table h1 {
+  font-weight: 700;
+  font-size: 32px;
+}
+
+.table table p {
+  color: #505F76;
+}
+
+.table table,
+tr,
+th,
+td {
+  text-align: left;
+  border: 1px solid black;
+  border-collapse: collapse;
+  padding: 1% 1% 1% 5%;
+  margin: 0 5%;
+}
+
+.table table thead {
+  background-color: #A73131;
+  color: white;
+}
+
+.table table tbody tr td:first-child {
+  color: #A73131;
+  font-weight: 600;
+}
+
+.table table tbody tr td:nth-child(2) {
+  font-weight: 600;
+}
+
+.table table tbody td:nth-child(3) {
+  color: #505F76;
+}
+
+/* table ends */
+/* missing parts starts */
+.position {
+  color: red;
+  background-color: hsla(0, 100%, 75%, 0.6);
+  border-radius: 16px;
+  padding: 3px 10px;
+}
+
+.stars {
+  text-align: center;
+  box-sizing: border-box;
+  line-height: 1.5;
+}
+
+.stars>h1 {
+  font-size: 56px;
+}
+
+.stars>p {
+  padding-bottom: 3%;
+}
+
+.stars .boxdiv {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  justify-content: space-around;
+  align-items: center;
+  gap: 2%;
+}
+
+.stars .boxdiv .ppls {
+  background-color: white;
+  display: block;
+  width: fit-content;
+  justify-self: center;
+  box-shadow: 0 0 3px black;
+  margin: 2%;
+  border-radius: 16px;
+  padding-bottom: 3%;
+}
+
+.stars .boxdiv .ppls img {
+  border-radius: 16px 16px 0 0;
+  width: 300px;
+  height: 300px;
+  object-fit: cover;
+  object-position: center;
+}
+
+.stars button {
+  margin: 5%;
+}
+
+.ticketpromo {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url(./img/Crowd_Edited.png);
+  height: 25vh;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+  border: 0;
+  padding: 0 5%;
+  border-radius: 16px;
+  margin: 1% 2%;
+}
+
+.ticketpromo .leftside {
+  display: flex;
+  align-items: center;
+  gap: 5%;
+}
+
+.ticketpromo h1 {
+  font-size: 46px;
+}
+/* missing part ends */
+
+
+
+
+
+/* footer starts */
+footer {
+  background-color: #000102;
+  padding: 2% 2% 0 2%;
+}
+
+footer .upper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 2%;
+}
+
+footer .lower {
+  display: flex;
+  justify-content: space-between;
+  padding-bottom: 1%;
+  color: white;
+  padding-top: 2%;
+}
+
+footer a {
+  text-decoration: none;
+  color: white;
+}
+
+/* footer */
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media screen and (max-width: 768px) {
+  .host .innerdiv {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+  }
+
+  .stars .boxdiv {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .ticketpromo {
+    height: fit-content;
+  }
+}
+
+@media screen and (max-width :960px) {
+  .stars .boxdiv {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
